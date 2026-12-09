@@ -15,7 +15,7 @@ A responsive personal portfolio built with plain HTML, CSS, and JavaScript.
 3. Open `index.html` in your browser, or use the Live Server extension in VS Code.
 
 ## Personalise before publishing
-1. The portfolio currently uses the display name `Mutuku` and the professional headline `Business Management & Digital Solutions`. Update these if you prefer different wording.
+1. The portfolio currently uses the display name `Dennis Mutuku` and the professional headline `Business Management & Digital Solutions`. Update these if you prefer different wording.
 2. The public contact email is `mutukudennis300@gmail.com`, and the WhatsApp contact is `0716863607`. Update the contact details in `index.html` if they change.
 3. The profile photo (`mutuku story.webp`) and logo (`Mutukus Logo.webp`) are included and used on the page. Replace either image while keeping its filename to update it.
 4. Review the project descriptions and practical experience for accuracy and add dates or organisation names if you want to share them publicly.
