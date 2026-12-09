@@ -4,6 +4,8 @@ A responsive personal portfolio built with plain HTML, CSS, and JavaScript.
 
 ## Files
 - `index.html` — page content and sections
+- `robots.txt` — crawler access and sitemap location
+- `sitemap.xml` — the canonical portfolio URL for search engines
 - `style.css` — design, layout, and responsive styling
 - `script.js` — mobile menu, reveal animations, footer year, and email-draft form
 

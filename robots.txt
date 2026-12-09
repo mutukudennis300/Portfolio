@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dennismutuku.fountainoflifechilderenshome.org/sitemap.xml
